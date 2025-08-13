@@ -1,0 +1,10 @@
+pyspark
+psycopg2-binary
+s3fs
+fsspec
+jupyterlab
+apache-airflow
+apache-airflow-providers-apache-spark
+pendulum
+pandas
+pyarrow
